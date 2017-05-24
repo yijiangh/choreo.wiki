@@ -1,0 +1,22 @@
+.. _dlog_tomcook:
+
+Thomas Cook's Development Log
+=================================
+
+Setup
+---------------------------------
+* Set up Ubuntu 14.04 with VMWare Workstaton Pro 12.
+* Install ROS indigo on the machine according to `this tutorial <http://wiki.ros.org/indigo/Installation/Ubuntu>`_ 
+
+
+KUKA + RViz + Moveit
+---------------------------------
+The `kuka_experimental repository <https://github.com/ros-industrial/kuka_experimental>`_ on github provides us with a set of robot model mesh files as well as .xacro robot description files.  With these files and ROS set up, you should be able to run 
+| ``roslaunch kuka_kr10_support test_kr10r1100sixx.launch`` 
+to open Rviz with a model of the KUKA robot and a joint state publisher input controller.
+
+In order to work with the robot in an collision-aware, physical simulation, we must add inertia matrices and integrate Moveit!. To generate inertia matrices for each link, use Solidworks to open each stl under meshes/collision/ and select the option to open it as a solid model as demonstrated `here <https://grabcad.com/tutorials/how-do-i-convert-stl-graphics-to-a-solid-model>`_. Under Mass properties you should now see an inertia matrix and mass.  Take these values for each link and put them into the macro.xacro file for each link definition. 
+
+Once the xacro is complete, follow the instructions `here <http://wiki.ros.org/Industrial/Tutorials/Create%20a%20URDF%20for%20an%20Industrial%20Robot#Generate_a_URDF_for_your_robot>`_ to generate the urdf file for the robot. 
+
+Finally, set up the MoveIt configuration for the robot by following the steps `here <http://wiki.ros.org/Industrial/Tutorials/Create_a_MoveIt_Pkg_for_an_Industrial_Robot>`_ and `here <http://docs.ros.org/indigo/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html#additional-reading>`_.
