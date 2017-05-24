@@ -1,8 +1,5 @@
 .. _dlog_tomcook:
 
-Thomas Cook's Development Log
-=================================
-
 Setup
 ---------------------------------
 * Set up Ubuntu 14.04 with VMWare Workstaton Pro 12.
