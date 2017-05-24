@@ -2,7 +2,7 @@
 
 Setup
 ---------------------------------
-* Set up Ubuntu 14.04 with VMWare Workstaton Pro 12.
+* Set up Ubuntu 14.04 with VMWare Workstaton Pro 12 (VMWare Fusion on macOS).
 * Install ROS indigo on the machine according to `this tutorial <http://wiki.ros.org/indigo/Installation/Ubuntu>`_ 
 *Versions were selected simply for expected compatibility and stability. Newer versions may work*
 
