@@ -8,7 +8,7 @@ Please remember to declare public Q_SLOT**S**: instead of public Q_SLOT: for slo
 
 Analysis of Simple_node - understanding move_group mechanism
 
-None of the incoming action/goal is working (has data) for move_group, all the planning & execution is called in simple_node.cpp using:
+None of the incoming action/goal is working (has data) for move_group, all the planning & execution is called in simple_node.cpp using (not working through the action/goal):
 
 `  ros::ServiceClient executeKnownTrajectoryServiceClient = node->serviceClient<moveit_msgs::ExecuteKnownTrajectory>(`
       `"/execute_kinematic_path");`
