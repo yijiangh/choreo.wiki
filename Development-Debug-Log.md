@@ -3,3 +3,21 @@
 > Object::connect: No such slot framefab::FrameFabRvizPanel::getScaleFactor()
 
 Please remember to declare public Q_SLOT**S**: instead of public Q_SLOT: for slot function. 
+
+#### June 1 2017
+
+Analysis of Simple_node - understanding move_group mechanism
+
+None of the incoming action/goal is working (has data) for move_group, all the planning & execution is called in simple_node.cpp using:
+
+`  ros::ServiceClient executeKnownTrajectoryServiceClient = node->serviceClient<moveit_msgs::ExecuteKnownTrajectory>(`
+      `"/execute_kinematic_path");`
+  `if (group->computeCartesianPath(way_points_msg, 0.05, 0, srv.request.trajectory) < 0.95)`
+  `{`
+    `// No trajectory can be found, aborting and sending error message:`
+    `res.ReturnStatus = false;`
+    `res.ReturnMessage = "Cannot reach pose!";`
+    `return true;`
+  `}`
+
+  `executeKnownTrajectoryServiceClient.call(srv);`
