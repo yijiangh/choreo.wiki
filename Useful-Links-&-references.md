@@ -42,6 +42,9 @@ Rotation representation:
 prc component layout, courtesy of [Braumann 2015][12].
 [![2017-06-02_142213.png](https://s11.postimg.org/cby334otf/2017-06-02_142213.png)](https://postimg.org/image/rxfen30rj/)
 
+#### ros_control
+![ros_control_diagram](http://wiki.ros.org/ros_control?action=AttachFile&do=get&target=gazebo_ros_control.png)
+
 ***
 
 [1] https://gitlab.com/InstitutMaupertuis/simple_rviz_plugin
