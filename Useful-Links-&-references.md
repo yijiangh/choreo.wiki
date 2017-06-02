@@ -37,6 +37,11 @@ Rotation representation:
 
 (related to RSI communication between program server and robot controller server) [RTOS wiki](https://en.wikipedia.org/wiki/Real-time_operating_system)[10] and [RT-Preempt Patch](https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO)[11] - a (soft) real time patch for linux kernal.
 
+#### MxAutomation
+
+prc component layout, courtesy of [Braumann 2015][12].
+[![2017-06-02_142213.png](https://s11.postimg.org/cby334otf/2017-06-02_142213.png)](https://postimg.org/image/rxfen30rj/)
+
 ***
 
 [1] https://gitlab.com/InstitutMaupertuis/simple_rviz_plugin
@@ -60,3 +65,6 @@ Rotation representation:
 [10] https://en.wikipedia.org/wiki/Real-time_operating_system
 
 [11] https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO
+
+[12] Braumann, J and Brell-Cokcan, S 2015, ‘Adaptive Robot Control’, Proceedings of the 33rd
+eCAADe Conference, Vienna, Austria
