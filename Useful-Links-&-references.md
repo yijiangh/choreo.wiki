@@ -18,6 +18,21 @@ Units, orientation conventions, chirality, rotation representations, and covaria
 
 Please check more in [tf2 ROS wiki](http://wiki.ros.org/tf2)[7] - chapter Coordinate Frame Conventions.
 
+**IMPORTANT:** standardize on **[SI units](https://en.wikipedia.org/wiki/International_System_of_Units)**[8] - important ones in our application: **Metre(m)**, **kilogram(kg)**, **second(s)**, kelvin(K), **randian(rad)**, newton(N).
+
+Chirality: all frame systems are [right-handed](http://en.wikipedia.org/wiki/Right-hand_rule)[9]
+
+Axis Orientation:
+- x forward
+- y left
+- z up
+
+Rotation representation:
+(prefered order listed)
+- quaternion
+- rotation matrix
+- fixed axis roll, pitch, yaw about x, y, z axes respectively
+
 ***
 
 
@@ -34,3 +49,7 @@ Please check more in [tf2 ROS wiki](http://wiki.ros.org/tf2)[7] - chapter Coordi
 [6] http://www.ros.org/reps/rep-0103.html
 
 [7] http://wiki.ros.org/tf2
+
+[8] https://en.wikipedia.org/wiki/International_System_of_Units
+
+[9] http://en.wikipedia.org/wiki/Right-hand_rule
