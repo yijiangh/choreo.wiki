@@ -33,8 +33,11 @@ Rotation representation:
 - rotation matrix
 - fixed axis roll, pitch, yaw about x, y, z axes respectively
 
-***
+#### Real-Time Operating System (RTOS)
 
+(related to RSI communication between program server and robot controller server) [RTOS wiki](https://en.wikipedia.org/wiki/Real-time_operating_system)[10] and [RT-Preempt Patch](https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO)[11] - a (soft) real time patch for linux kernal.
+
+***
 
 [1] https://gitlab.com/InstitutMaupertuis/simple_rviz_plugin
 
@@ -53,3 +56,7 @@ Rotation representation:
 [8] https://en.wikipedia.org/wiki/International_System_of_Units
 
 [9] http://en.wikipedia.org/wiki/Right-hand_rule
+
+[10] https://en.wikipedia.org/wiki/Real-time_operating_system
+
+[11] https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO
