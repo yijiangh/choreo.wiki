@@ -12,9 +12,11 @@
 
 [Godel](https://github.com/ros-industrial-consortium/godel)[4] (Also it is a fantastic example for integrating [decartes](https://github.com/ros-industrial-consortium/descartes)[5])
 
-#### **TF2 Conventions** Units, orientation conventions, chirality, rotation representations, and covariance representations
+#### **TF2 Conventions** 
 
-covered in [REP 103](http://www.ros.org/reps/rep-0103.html)[6]
+Units, orientation conventions, chirality, rotation representations, and covariance representations are covered in [REP 103](http://www.ros.org/reps/rep-0103.html)[6]
+
+Please check more in [tf2 ROS wiki](http://wiki.ros.org/tf2)[7] - chapter Coordinate Frame Conventions.
 
 ***
 
@@ -30,3 +32,5 @@ covered in [REP 103](http://www.ros.org/reps/rep-0103.html)[6]
 [5] https://github.com/ros-industrial-consortium/descartes
 
 [6] http://www.ros.org/reps/rep-0103.html
+
+[7] http://wiki.ros.org/tf2
