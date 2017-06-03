@@ -47,6 +47,8 @@ prc component layout, courtesy of [Braumann 2015][12].
 
 A high-level overview of the project can be found in the ROScon 2014 talk entitled ros_control: An overview ([slides](http://roscon.ros.org/2014/wp-content/uploads/2014/07/ros_control_an_overview.pdf), [video](https://vimeo.com/107507546)).
 
+[![1.png](https://s11.postimg.org/a69z67f1v/image.png)](https://postimg.org/image/kgce5g4xb/)
+
 ***
 
 [1] https://gitlab.com/InstitutMaupertuis/simple_rviz_plugin
