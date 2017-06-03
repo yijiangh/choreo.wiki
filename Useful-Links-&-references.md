@@ -45,7 +45,7 @@ prc component layout, courtesy of [Braumann 2015][12].
 #### ros_control
 ![ros_control_diagram](http://wiki.ros.org/ros_control?action=AttachFile&do=get&target=gazebo_ros_control.png)
 
-A high-level overview of the project can be found in the ROScon 2014 talk entitled ros_control: An overview ([slides](http://roscon.ros.org/2014/wp-content/uploads/2014/07/ros_control_an_overview.pdf), [video](https://vimeo.com/107507546).
+A high-level overview of the project can be found in the ROScon 2014 talk entitled ros_control: An overview ([slides](http://roscon.ros.org/2014/wp-content/uploads/2014/07/ros_control_an_overview.pdf), [video](https://vimeo.com/107507546)).
 
 ***
 
