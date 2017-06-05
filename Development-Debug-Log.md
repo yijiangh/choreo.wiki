@@ -21,3 +21,15 @@ None of the incoming action/goal is working (has data) for move_group, all the p
   `}`
 
   `executeKnownTrajectoryServiceClient.call(srv);`
+
+#### June 5 2017
+undefined reference to member function declared in another catkin package:
+
+The compiler need to know the existence of this function, by claiming it in catkin_packge:
+
+`catkin_package(`
+  `INCLUDE_DIRS`
+    `include`
+  `LIBRARIES`
+    `${PROJECT_NAME}`
+`)`
