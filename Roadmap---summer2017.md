@@ -28,4 +28,13 @@
 
 ***
 
-- 
+- Test the entire workflow on real robot, without hardware IO (extrusion, cooling etc)
+
+***
+
+- Integrate IO commands & Customized Modification
+  - Maybe find out a way to link with gh or get a rviz QtPlugin (with interactive marker)
+
+***
+
+- Print Test
