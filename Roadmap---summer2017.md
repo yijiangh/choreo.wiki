@@ -2,7 +2,7 @@
 
 ***
 
-- [In Progress] PostProcessor Plan + Code (**1 week, June/8 - June/17**)
+- [**In Progress**] PostProcessor Plan + Code (**1 week, June/8 - June/17**)
   - PostProcessor Test (with only cartestian planning) on real robot (included)
   - Robot speed control problem
   - Joint Development with ROS-I community - [robodk_post_processor](https://github.com/ros-industrial/robodk_postprocessors)
