@@ -1,3 +1,6 @@
+#### Creating collision envelope for end effector (convex hull)
+[Melon Soft](http://melonsoft.wixsite.com/index/convexhull)
+
 #### For Qt GUI plugin example & the split-thread technique:
 
 [simple_rviz_plugin](https://gitlab.com/InstitutMaupertuis/simple_rviz_plugin)[1]
