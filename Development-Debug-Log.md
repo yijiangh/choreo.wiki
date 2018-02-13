@@ -1,5 +1,7 @@
 #### Feb 13 2018 - base position records
+
 Voronoi - x 700 y 0 z 23.5
+
 Mars - x 670 y 0 z 23.5
 
 #### May 6 2017 - connect QCombobox to signal not working
