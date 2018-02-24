@@ -1,3 +1,17 @@
+#### Feb 24 2018 - RobArch2018 examples
+
+TopOpt-100: 
+
+```
+scale: *2 + rhino scale up 20 mm
+Base: 700, 0, 23.5
+element number: 237
+number of layers: 15 (include pillars)
+number of partial assignment visited: 286
+number of backtrack: 77
+seq search time: 1307 secs
+```
+
 #### Feb 13 2018 - base position records
 
 Voronoi - x 700 y 0 z 23.5
