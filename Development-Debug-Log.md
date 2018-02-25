@@ -12,6 +12,18 @@ number of backtrack: 77
 seq search time: 1307 secs
 ```
 
+TopOpt-201: 
+
+```
+scale: *2
+Base: 700, 0, 23.5
+element number: 230
+number of layers: 19 (include pillars)
+number of partial assignment visited: 243
+number of backtrack: 29
+seq search time: 616 secs
+```
+
 #### Feb 13 2018 - base position records
 
 Voronoi - x 700 y 0 z 23.5
