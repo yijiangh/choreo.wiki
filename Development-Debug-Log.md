@@ -7,9 +7,9 @@ scale: *2 + rhino scale up 20 mm
 Base: 700, 0, 23.5
 element number: 237
 number of layers: 15 (include pillars)
-number of partial assignment visited: 286
-number of backtrack: 77
-seq search time: 1307 secs
+number of partial assignment visited: 302
+number of backtrack: 93
+seq search time: 1390 secs
 ```
 
 TopOpt-201: 
