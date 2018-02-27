@@ -1,3 +1,15 @@
+#### Feb 27 2018
+
+TopOpt-100_less_support_small-2-27-2018:
+
+```
+Ground ref pt x: 660
+Ground ref pt y: 0
+Ground ref pt z: 24.2
+element diameter: 1.5
+shrink length: 2
+```
+
 #### Feb 24 2018
 
 Print bed z position change to 24.2 mm
