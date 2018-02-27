@@ -1,3 +1,7 @@
+#### Feb 24 2018
+
+Print bed z position change to 24.2 mm
+
 #### Feb 24 2018 - RobArch2018 examples
 
 TopOpt-100: 
