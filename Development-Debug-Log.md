@@ -32,7 +32,10 @@ TopOpt-201:
 
 ```
 scale: *2
-Base: 700, 0, 23.5
+Base: 680, 0, 24.2
+element diameter: 1.5
+shrink length: 2
+---
 element number: 230
 number of layers: 19 (include pillars)
 number of partial assignment visited: 243
