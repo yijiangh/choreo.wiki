@@ -3,7 +3,7 @@
 TopOpt-100_less_support_small-2-27-2018:
 
 ```
-Ground ref pt x: 660
+Ground ref pt x: 680
 Ground ref pt y: 0
 Ground ref pt z: 24.2
 element diameter: 1.5
