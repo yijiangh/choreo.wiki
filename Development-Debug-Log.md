@@ -1,3 +1,17 @@
+#### Mar 3 2018 - TopOpt results fabricated!
+
+[topopt-100_s1.0_03-03-2018.pwf](https://github.com/yijiangh/framefab_mpp_test_models/blob/9283d5d8616af23e007c9368a9c62c4aef9eefe1/orginal_models/robarch-topopt-100/topopt-100_s1.0_03-03-2018.pwf)
+
+```
+Ground ref pt x: 670
+Ground ref pt y: 0
+Ground ref pt z: 24.2
+element diameter: 1.5
+shrink length: 3
+```
+
+Main trajectory results obtained with STOMP (timestep 200) with a few RRT* patch (0.0005).
+
 #### Feb 27 2018
 
 TopOpt-100_less_support_small-2-27-2018:
