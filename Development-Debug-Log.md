@@ -1,6 +1,8 @@
 #### Mar 3 2018 - TopOpt results fabricated!
 
-[topopt-100_s1.0_03-03-2018.pwf](https://github.com/yijiangh/framefab_mpp_test_models/blob/9283d5d8616af23e007c9368a9c62c4aef9eefe1/orginal_models/robarch-topopt-100/topopt-100_s1.0_03-03-2018.pwf)
+Model [topopt-100_s1.0_03-03-2018.pwf](https://github.com/yijiangh/framefab_mpp_test_models/blob/9283d5d8616af23e007c9368a9c62c4aef9eefe1/orginal_models/robarch-topopt-100/topopt-100_s1.0_03-03-2018.pwf)
+
+Seq: [robarch-100_s_1_seq.json](https://github.com/yijiangh/framefab_mpp_test_models/blob/9283d5d8616af23e007c9368a9c62c4aef9eefe1/seq_results/robarch-topopt-100/robarch-100_s_1_seq.json)
 
 ```
 Ground ref pt x: 670
