@@ -1,3 +1,10 @@
+#### April 4 2018
+
+The trajectory data stream works like this:
+
+process planner -> core service -> framefab_execution_gatekepper -> framefab_simulation_execution -> industrial_robot_simulator
+
+
 #### Mar 3 2018 - TopOpt results fabricated!
 
 Model [topopt-100_s1.0_03-03-2018.pwf](https://github.com/yijiangh/framefab_mpp_test_models/blob/9283d5d8616af23e007c9368a9c62c4aef9eefe1/orginal_models/robarch-topopt-100/topopt-100_s1.0_03-03-2018.pwf)
