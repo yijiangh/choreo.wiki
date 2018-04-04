@@ -1,3 +1,6 @@
+#### Moveit! simple grasp planning
+Should be worth taking a look at: https://github.com/davetcoleman/moveit_simple_grasps
+
 #### Creating collision envelope for end effector (convex hull)
 [Melon Soft](http://melonsoft.wixsite.com/index/convexhull)
 
