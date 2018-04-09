@@ -1,3 +1,11 @@
+#### April 9 2018
+
+For now, switching between `picknplace` and `spatial_extrusion` requires **manual** changing on the following lines of code and recompile:
+
+in core_service: `TaskSequenceProcessing srv server:` change **srv.request.action**.
+
+in gui: `selection_widget::orderValueChanged`: change **srv.requst.assembly_type**.
+
 #### April 4 2018
 
 The trajectory data stream works like this:
