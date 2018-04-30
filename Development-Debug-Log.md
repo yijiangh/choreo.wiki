@@ -1,3 +1,13 @@
+#### April 30 2018
+
+FFAnalyzer seq search finished:
+ Number of edges: 266
+Number of partial assignment visited: 350, Number of backtrack: 84
+
+Direct Search: total-time:1966.1056   count:   1   avg-time:1966.1056
+[ INFO] [1525105820.855814308]: [ts planner] json output path: /home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-310/topopt-310.json
+/home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-310/topopt-310.json
+
 #### April 9 2018
 
 For now, switching between `picknplace` and `spatial_extrusion` requires **manual** changing on the following lines of code and recompile:
