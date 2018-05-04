@@ -28,6 +28,14 @@ Retraction Planning took 3.93062 seconds.
 
 **Topopt310:**
 
+FFAnalyzer seq search finished:
+ Number of edges: 310
+Number of partial assignment visited: 376, Number of backtrack: 66
+
+Direct Search: total-time:2170.2497   count:   1   avg-time:2170.2497
+
+
+
 #### April 30 2018
 
 FFAnalyzer seq search finished:
