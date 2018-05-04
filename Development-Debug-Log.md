@@ -34,7 +34,11 @@ Number of partial assignment visited: 376, Number of backtrack: 66
 
 Direct Search: total-time:2170.2497   count:   1   avg-time:2170.2497
 
-
+[ INFO] [1525454323.144597090]: [CLTRRT] RRT* sol cost 218.655 after 1240 secs.
+[ INFO] [1525454335.841092396]: [CLTRRT] Graph construction and searching took: 12.6964 seconds
+[ INFO] [1525454335.872667933]: [CLT RRT*] CLT RRT* Search took 1271.61 seconds
+Retraction Planning took 8.15563 seconds.
+[Process Planning] Transition Planning took 893.184 seconds.
 
 #### April 30 2018
 
