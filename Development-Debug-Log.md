@@ -1,5 +1,6 @@
 #### May 3 2018
-topopt100:
+**topopt100:**
+
 Number of edges: 132
 Number of partial assignment visited: 132, Number of backtrack: 0
 
@@ -12,13 +13,20 @@ Process planning: 528 s
 [ INFO] [1525399080.737458438]: [retraction planning] Retraction Planning took 23.3994 seconds.
 Transition Planning took 463.826 seconds.
 
-Topopt205:
+**Topopt205:**
+
 FFAnalyzer seq search finished:
  Number of edges: 164
 Number of partial assignment visited: 166, Number of backtrack: 2
 
 Direct Search: total-time:648.8058   count:   1   avg-time:648.8058
+[ INFO] [1525404396.666333819]: [CLTRRT] RRT* sol cost 103.774 after 656 secs.
+[ INFO] [1525404401.277290354]: [CLTRRT] Graph construction and searching took: 4.61086 seconds
+[ INFO] [1525404401.292254319]: [CLT RRT*] CLT RRT* Search took 666.631 seconds
+Retraction Planning took 3.93062 seconds.
+[Process Planning] Transition Planning took 540.017 seconds.
 
+**Topopt310:**
 
 #### April 30 2018
 
