@@ -1,3 +1,14 @@
+#### May 3 2018
+topopt100:
+Number of edges: 132
+Number of partial assignment visited: 132, Number of backtrack: 0
+
+Direct Search: total-time:474.7079   count:   1   avg-time:474.7079
+[ INFO] [1525397450.094055894]: [ts planner] json output path: /home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-100/topopt-100_iass2018_record.json
+
+Process planning: 528
+
+
 #### April 30 2018
 
 FFAnalyzer seq search finished:
