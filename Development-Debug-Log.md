@@ -6,7 +6,18 @@ Number of partial assignment visited: 132, Number of backtrack: 0
 Direct Search: total-time:474.7079   count:   1   avg-time:474.7079
 [ INFO] [1525397450.094055894]: [ts planner] json output path: /home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-100/topopt-100_iass2018_record.json
 
-Process planning: 528
+Process planning: 528 s
+[ INFO] [1525399057.291555107]: [CLTRRT] Graph construction and searching took: 5.43926 seconds
+[ INFO] [1525399057.312306648]: [CLT RRT*] CLT RRT* Search took 549.361 seconds
+[ INFO] [1525399080.737458438]: [retraction planning] Retraction Planning took 23.3994 seconds.
+Transition Planning took 463.826 seconds.
+
+Topopt205:
+FFAnalyzer seq search finished:
+ Number of edges: 164
+Number of partial assignment visited: 166, Number of backtrack: 2
+
+Direct Search: total-time:648.8058   count:   1   avg-time:648.8058
 
 
 #### April 30 2018
