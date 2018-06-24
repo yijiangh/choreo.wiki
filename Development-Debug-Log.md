@@ -1,6 +1,8 @@
 #### June 24 2018
 **large scale topopt beam:**
 
+2000, 0, 400
+
 FFAnalyzer seq search finished:
  Number of edges: 310
 Number of partial assignment visited: 314, Number of backtrack: 4
