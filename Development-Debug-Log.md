@@ -1,3 +1,16 @@
+#### June 24 2018
+**large scale topopt beam:**
+
+FFAnalyzer seq search finished:
+ Number of edges: 310
+Number of partial assignment visited: 314, Number of backtrack: 4
+
+Direct Search: total-time:539.6329   count:   1   avg-time:539.6329
+[ INFO] [1529867151.304806454]: [ts planner] json output path: /home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-310/topopt-310_s7_gaint.json
+/home/yijiangh/Documents/framefab_mpp_test_models/seq_results/topopt-310/topopt-310_s7_gaint.json
+path file saved successfully!
+
+
 #### May 3 2018
 **topopt100:**
 
