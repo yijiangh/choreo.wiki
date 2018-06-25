@@ -40,7 +40,7 @@ and in `Planning functionality`, replace `<arg name="pipeline" value="ompl"/>` w
 
 ***
 
-`controller.yaml`:
+`controllers.yaml`:
 
 ```
 controller_list:
