@@ -1,3 +1,17 @@
+#### July 9 2018
+
+**topopt-100 (smal vault) rerun**
+
+```base: 650, 0, 23.5```
+
+```
+FFAnalyzer seq search finished:
+ Number of edges: 132
+Number of partial assignment visited: 1437, Number of backtrack: 1305
+
+Direct Search: total-time:10846.6067   count:   1   avg-time:10846.6067
+```
+
 #### June 24 2018
 **large scale topopt beam:**
 
